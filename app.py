@@ -136,8 +136,8 @@ if uploaded_file:
 
     st.sidebar.subheader("2. Mappez vos colonnes")
     col_options = df.columns.tolist()
-    text_col = st.sidebar.selectbox("Colonne Texte (Obligatoire)", col_options)
-    date_col = st.sidebar.selectbox("Colonne Date (Optionnel)", ["None"] + col_options)
+    text_col = st.sidebar.selectbox("Colonne Avis (Obligatoire)", col_options)
+    date_col = st.sidebar.selectbox("Colonne Date (Obligatoire)", ["None"] + col_options)
     category_col = st.sidebar.selectbox("Colonne Catégorie (Optionnel)", ["None"] + col_options)
     
     if st.sidebar.button("🚀 Lancer l'Analyse", type="primary"):
